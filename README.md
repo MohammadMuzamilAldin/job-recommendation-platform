@@ -29,7 +29,7 @@ A full-stack career intelligence tool that provides semantic job recommendations
 ### 1. Clone & Setup Environment
 
 ```bash
-git clone https://github.com/varundasari-de/job-recommendation-platform.git
+git clone https://github.com/MohammadMuzamilAldin/job-recommendation-platform.git
 cd job-recommendation-platform
 cp .env.example .env
 # Edit .env with your API keys (see below)
